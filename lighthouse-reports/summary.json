@@ -1,0 +1,178 @@
+[
+  {
+    "page": "home",
+    "url": "https://dylanbochman.com",
+    "performance": 98,
+    "accessibility": 100,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "2.1 s",
+    "fcp": "1.1 s",
+    "cls": "0",
+    "tbt": "130 ms",
+    "runs": 3,
+    "performanceRange": [
+      80,
+      98
+    ],
+    "tbtRangeMs": [
+      125,
+      509
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "blog",
+    "url": "https://dylanbochman.com/blog",
+    "performance": 86,
+    "accessibility": 96,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "1.2 s",
+    "fcp": "1.2 s",
+    "cls": "0",
+    "tbt": "550 ms",
+    "runs": 3,
+    "performanceRange": [
+      79,
+      99
+    ],
+    "tbtRangeMs": [
+      133,
+      550
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "blog-post-404",
+    "url": "https://dylanbochman.com/blog/2026-01-08-fixing-404-errors-on-github-pages-spas",
+    "performance": 76,
+    "accessibility": 100,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "5.7 s",
+    "fcp": "1.0 s",
+    "cls": "0",
+    "tbt": "190 ms",
+    "runs": 3,
+    "performanceRange": [
+      76,
+      96
+    ],
+    "tbtRangeMs": [
+      187,
+      233
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "projects",
+    "url": "https://dylanbochman.com/projects",
+    "performance": 98,
+    "accessibility": 98,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "1.3 s",
+    "fcp": "1.3 s",
+    "cls": "0",
+    "tbt": "70 ms",
+    "runs": 3,
+    "performanceRange": [
+      83,
+      99
+    ],
+    "tbtRangeMs": [
+      73,
+      102
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "project-slo",
+    "url": "https://dylanbochman.com/projects/slo-tool",
+    "performance": 98,
+    "accessibility": 100,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "1.1 s",
+    "fcp": "1.1 s",
+    "cls": "0",
+    "tbt": "160 ms",
+    "runs": 3,
+    "performanceRange": [
+      98,
+      99
+    ],
+    "tbtRangeMs": [
+      127,
+      161
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "project-statuspage",
+    "url": "https://dylanbochman.com/projects/statuspage-update",
+    "performance": 84,
+    "accessibility": 100,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "4.4 s",
+    "fcp": "1.0 s",
+    "cls": "0",
+    "tbt": "100 ms",
+    "runs": 3,
+    "performanceRange": [
+      84,
+      99
+    ],
+    "tbtRangeMs": [
+      103,
+      111
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "project-oncall",
+    "url": "https://dylanbochman.com/projects/oncall-coverage",
+    "performance": 97,
+    "accessibility": 96,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "1.3 s",
+    "fcp": "1.3 s",
+    "cls": "0",
+    "tbt": "180 ms",
+    "runs": 3,
+    "performanceRange": [
+      82,
+      97
+    ],
+    "tbtRangeMs": [
+      140,
+      187
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  },
+  {
+    "page": "runbook",
+    "url": "https://dylanbochman.com/runbook",
+    "performance": 98,
+    "accessibility": 100,
+    "seo": 100,
+    "bestPractices": 100,
+    "lcp": "1.1 s",
+    "fcp": "1.1 s",
+    "cls": "0",
+    "tbt": "180 ms",
+    "runs": 3,
+    "performanceRange": [
+      97,
+      99
+    ],
+    "tbtRangeMs": [
+      105,
+      209
+    ],
+    "collectedAt": "2026-11-30T18:12:17.736Z"
+  }
+]

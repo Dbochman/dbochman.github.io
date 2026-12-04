@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-04T14:11:10.514Z",
+  "searchConsole": {
+    "lastCheck": "2026-12-04T14:10:37.892Z",
+    "clicks": 1,
+    "impressions": 138,
+    "averageCTR": 0.72,
+    "averagePosition": 15.8
+  },
+  "analytics": {
+    "lastCheck": "2026-12-04T14:11:10.016Z",
+    "sessions_7d": 490,
+    "users_7d": 490,
+    "pageviews_7d": 507,
+    "avgSessionDuration": 4,
+    "bounceRate": 0.9,
+    "topPages": [
+      {
+        "page": "/",
+        "pageViews": 119
+      },
+      {
+        "page": "/blog",
+        "pageViews": 91
+      },
+      {
+        "page": "/runbook",
+        "pageViews": 40
+      },
+      {
+        "page": "/projects/incident-command-diagrams",
+        "pageViews": 36
+      },
+      {
+        "page": "/projects/retry-storm-simulator",
+        "pageViews": 32
+      }
+    ]
+  },
+  "webVitals": {
+    "lastCheck": "2026-12-04T14:11:10.016Z",
+    "source": "rum",
+    "metrics": {
+      "TTFB": {
+        "count": 585,
+        "average": 259.4188034188034,
+        "unit": "ms",
+        "ratings": {
+          "good": 539,
+          "needs-improvement": 15,
+          "poor": 31
+        },
+        "goodPercent": 92
+      },
+      "FCP": {
+        "count": 444,
+        "average": 630.5900900900901,
+        "unit": "ms",
+        "ratings": {
+          "good": 401,
+          "needs-improvement": 16,
+          "poor": 27
+        },
+        "goodPercent": 90
+      },
+      "LCP": {
+        "count": 269,
+        "average": 614.5910780669145,
+        "unit": "ms",
+        "ratings": {
+          "good": 263,
+          "needs-improvement": 4,
+          "poor": 2
+        },
+        "goodPercent": 98
+      },
+      "CLS": {
+        "count": 281,
+        "average": 0.039911032028469746,
+        "unit": "",
+        "ratings": {
+          "good": 223,
+          "needs-improvement": 54,
+          "poor": 4
+        },
+        "goodPercent": 79
+      },
+      "INP": {
+        "count": 114,
+        "average": 69.54385964912281,
+        "unit": "ms",
+        "ratings": {
+          "good": 112,
+          "needs-improvement": 2,
+          "poor": 0
+        },
+        "goodPercent": 98
+      }
+    }
+  }
+}
