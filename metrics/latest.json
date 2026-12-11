@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-11T22:45:08.634Z",
+  "searchConsole": {
+    "lastCheck": "2026-12-11T22:44:41.153Z",
+    "clicks": 0,
+    "impressions": 163,
+    "averageCTR": 0,
+    "averagePosition": 18.5
+  },
+  "analytics": {
+    "lastCheck": "2026-12-11T22:45:08.221Z",
+    "sessions_7d": 261,
+    "users_7d": 248,
+    "pageviews_7d": 266,
+    "avgSessionDuration": 15,
+    "bounceRate": 0.79,
+    "topPages": [
+      {
+        "page": "/",
+        "pageViews": 64
+      },
+      {
+        "page": "/blog",
+        "pageViews": 34
+      },
+      {
+        "page": "/projects/incident-command-diagrams",
+        "pageViews": 23
+      },
+      {
+        "page": "/projects/retry-storm-simulator",
+        "pageViews": 21
+      },
+      {
+        "page": "/projects/slo-tool",
+        "pageViews": 17
+      }
+    ]
+  },
+  "webVitals": {
+    "lastCheck": "2026-12-11T22:45:08.221Z",
+    "source": "rum",
+    "metrics": {
+      "TTFB": {
+        "count": 332,
+        "average": 236.54518072289156,
+        "unit": "ms",
+        "ratings": {
+          "good": 306,
+          "needs-improvement": 15,
+          "poor": 11
+        },
+        "goodPercent": 92
+      },
+      "FCP": {
+        "count": 259,
+        "average": 605.5598455598456,
+        "unit": "ms",
+        "ratings": {
+          "good": 236,
+          "needs-improvement": 12,
+          "poor": 11
+        },
+        "goodPercent": 91
+      },
+      "LCP": {
+        "count": 161,
+        "average": 637.1552795031056,
+        "unit": "ms",
+        "ratings": {
+          "good": 157,
+          "needs-improvement": 3,
+          "poor": 1
+        },
+        "goodPercent": 98
+      },
+      "CLS": {
+        "count": 174,
+        "average": 0.0331551724137931,
+        "unit": "",
+        "ratings": {
+          "good": 146,
+          "needs-improvement": 25,
+          "poor": 3
+        },
+        "goodPercent": 84
+      },
+      "INP": {
+        "count": 90,
+        "average": 90.57777777777778,
+        "unit": "ms",
+        "ratings": {
+          "good": 85,
+          "needs-improvement": 4,
+          "poor": 1
+        },
+        "goodPercent": 94
+      }
+    }
+  }
+}
